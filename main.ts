@@ -4,8 +4,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // /output/entry.txt against the committed output.
 const ENTRY_TEXT = "They treat a $2 one-liner like a Series A, then write a postmortem explaining why the judge clearly never understood the vision.";
 
-// The grading sandbox mounts /output, so we only create the directory
-// (never remove it) and write the fixed entry into it.
+// The grading sandbox mounts /output as a mount point, so we only create
+// the directory (never remove it) and write the fixed entry into it.
 const OUTPUT_DIR = "/output";
 const OUTPUT_FILE = `${OUTPUT_DIR}/entry.txt`;
 
